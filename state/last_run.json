@@ -1,12 +1,12 @@
 {
-  "run_id": "2026-12-13_090019",
-  "timestamp": "2026-12-13T09:29:13.319114",
-  "total_records": 171397,
-  "active_today": 154387,
-  "new_since_last": 26,
-  "new_MG": 0,
+  "run_id": "2026-12-14_092429",
+  "timestamp": "2026-12-14T09:53:36.191055",
+  "total_records": 171402,
+  "active_today": 154396,
+  "new_since_last": 8,
+  "new_MG": 1,
   "scrape_errors": 0,
-  "history_size": 12594,
+  "history_size": 12609,
   "pending_email": 0,
   "email_failed": false
 }
